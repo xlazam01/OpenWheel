@@ -9,8 +9,8 @@ namespace openwheel
 {
 
 constexpr int UsbVid = 0x1209;          // pid.codes
-constexpr int UsbPidOpenWheel = 0x2180; // registered (pull request pending, see docs/USB_IDS.md)
-constexpr int UsbPidTest = 0x0001;      // shared pid.codes test PID used by development firmware
+constexpr int UsbPidOpenWheel = 0x2180; // assigned by pid.codes (docs/USB_IDS.md)
+constexpr int UsbPidTest = 0x0001;      // shared pid.codes test PID used by older firmware
 
 struct UsbPort
 {

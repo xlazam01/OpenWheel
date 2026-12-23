@@ -73,9 +73,9 @@ Example: `OPENWHEEL,G0B1,FW1.4.0,3,207834924B31#`. A host should accept a port o
 the protocol version is supported. Used for automatic detection after matching the USB VID/PID.
 The serial is the same string as the USB serial number descriptor.
 
-**Identify first.** OpenWheel uses the shared pid.codes test PID `1209:0001`, like its sister
-device AstroUniBoard and other hobby devices, so a port found by VID/PID alone may be another
-device. Since protocol 3 (firmware 1.4) the wheel therefore rejects every command except `:25#` and
+**Identify first.** OpenWheel has its own USB ID `1209:2180`, but older firmware uses the shared
+pid.codes test PID `1209:0001`, like its sister device AstroUniBoard and other hobby devices, so a
+port found by VID/PID alone may be another device. Since protocol 3 (firmware 1.4) the wheel therefore rejects every command except `:25#` and
 `:32#` with `ERR,16` (not identified) until a host has sent `:32#`. The lock comes back:
 
 - at power-on and after every reset (`:22#`, `:31#`, watchdog, brown-out), and

@@ -6,11 +6,11 @@ the `:32#` identify command.
 
 | PID    | Product                | Status |
 |--------|------------------------|--------|
-| 0x2180 | OpenWheel Filter Wheel | requested: <https://github.com/pidcodes/pidcodes.github.com/pull/1323> |
-| 0x0001 | pid.codes test PID     | used by firmware builds until 0x2180 is assigned |
+| 0x2180 | OpenWheel Filter Wheel | assigned 2026-11-25: <https://pid.codes/1209/2180/>; used by current firmware builds |
+| 0x0001 | pid.codes test PID     | used by older firmware builds (release 1.1.0 and earlier) |
 
 The test PID 0x0001 is shared by many test devices: do not ship it, and do not run two different
 0x0001 devices on one PC with the ASCOM driver. The drivers accept both PIDs.
 
-After 0x2180 is assigned: set `USBD_PID=0x2180` in `fw/platformio.ini`, rebuild and reflash. The
-wheel re-enumerates with the new ID (and usually a new COM port number); the drivers don't care.
+The PID is set by `USBD_PID` in `fw/platformio.ini`. A wheel updated from older firmware re-enumerates
+with the new ID (and usually a new COM port number); the drivers don't care.

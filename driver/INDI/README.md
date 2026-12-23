@@ -179,7 +179,4 @@ Only `src/indi_openwheel.*` depends on libindi. The protocol reference is
 
 The folder follows the layout of the [indi-3rdparty](https://github.com/indilib/indi-3rdparty) drivers:
 CMake, `indi_openwheel.xml.cmake`, udev rule. The plan is to submit it there as `indi-openwheel` once
-both of these are done:
-
-- pid.codes has merged PID `0x2180`
-- the driver has been tested on the real wheel in Ekos
+the driver has been tested on the real wheel in Ekos. (pid.codes assigned PID `0x2180` on 2026-11-25.)

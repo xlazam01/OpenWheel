@@ -1,4 +1,4 @@
-# OpenWheel filter wheel (pid.codes VID 0x1209, PID 0x2180; 0x0001 = test PID of development firmware).
+# OpenWheel filter wheel (pid.codes VID 0x1209, PID 0x2180; 0x0001 = test PID of older firmware).
 # - /dev/openwheel symlink (the first wheel); /dev/serial/by-id/ has a stable name per wheel anyway
 # - ModemManager must not probe the wheel: it sends AT commands to any new CDC ACM port
 # - readable/writable by the dialout group (the INDI user is usually in it)
