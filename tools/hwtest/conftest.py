@@ -3,8 +3,8 @@ Every command is answered: value#, OK# or ERR,<code>#.
 
 Identify first (protocol 3): every time the port is opened the wheel accepts only :25# and :32#
 until it has been identified, so Wheel.open() always pings and identifies before anything else.
-The wheel is found by its USB serial number (also after a reboot), never as "the first 1209:0001
-port": other devices (e.g. AstroUniBoard) share the pid.codes test PID."""
+The wheel is found by its USB serial number (also after a reboot), never as "the first matching
+port": other devices (e.g. AstroUniBoard) share the test PID 1209:0001 of older firmware."""
 import time
 from datetime import datetime
 from pathlib import Path
@@ -14,7 +14,7 @@ import serial
 from serial.tools import list_ports
 
 USB_VID = 0x1209
-USB_PIDS = (0x2180, 0x0001)   # OpenWheel (pending), shared pid.codes test PID
+USB_PIDS = (0x2180, 0x0001)   # OpenWheel, shared pid.codes test PID (older firmware)
 
 
 def find_port(usb_serial):

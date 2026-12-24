@@ -88,8 +88,8 @@ namespace OpenWheel.Core
     public static class OpenWheelUsb
     {
         public const int Vid = 0x1209;          // pid.codes
-        public const int PidOpenWheel = 0x2180; // registered (pull request pending)
-        public const int PidTest = 0x0001;      // shared pid.codes test PID, used by development firmware
+        public const int PidOpenWheel = 0x2180; // assigned by pid.codes
+        public const int PidTest = 0x0001;      // shared pid.codes test PID, used by older firmware
 
         public static bool IsCandidate(UsbSerialDevice d)
         {

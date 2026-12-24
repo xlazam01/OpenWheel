@@ -6,7 +6,7 @@ Handles serial communication with the filter wheel using the OpenWheel protocol
 Identify first (protocol 3): after the port is opened the wheel accepts only :25# (ping) and
 :32# (identify); everything else answers ERR,16 until :32# has been sent. connect() therefore
 pings and identifies before anything else and refuses a port that is not an OpenWheel (other
-devices share the USB test PID 1209:0001). Port settings (timeout, DTR, RTS, baud) are set
+devices share the USB test PID 1209:0001 of older firmware). Port settings (timeout, DTR, RTS, baud) are set
 before open() and never changed afterwards: pyserial re-applies them on every assignment, which
 the wheel sees as a new session and locks itself again.
 """

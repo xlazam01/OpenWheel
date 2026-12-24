@@ -119,7 +119,7 @@ driver/ASCOM/
 
 ## 9. Decisions
 
-- Q1 VID/PID: **pid.codes VID 0x1209**, wheel PID **0x2180** (planned, see `docs/USB_IDS.md`); test PID 0x0001 until the pid.codes PR is merged. Only the STM32G0B1 target remains (F103 removed).
+- Q1 VID/PID: **pid.codes VID 0x1209**, wheel PID **0x2180** (assigned 2026-11-25, see `docs/USB_IDS.md`); the test PID 0x0001 of older firmware is still accepted. Only the STM32G0B1 target remains (F103 removed).
 - Q2 Acks: **every command replies** `OK#` or `ERR,<code>#`; GUI and hw tests updated.
 - Q3 Status UI: **setup-dialog live-status tab only**, no tray app.
 - Q4 Legacy firmware: **new firmware required**; no manual-COM fallback for old devices.
